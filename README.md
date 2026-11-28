@@ -2,7 +2,9 @@
 
 Public pages for OmniGamer, a desktop app for gamers and streamers.
 
-- Home: https://atguru.github.io/omnigamer/
+The site is also served at https://omnigamer.atguru.xyz/ .
+
+- Home: https://omnigamer.atguru.xyz/ and https://atguru.github.io/omnigamer/
 - Privacy Policy: https://atguru.github.io/omnigamer/privacy.html
 - Terms of Service: https://atguru.github.io/omnigamer/terms.html
 - Data deletion: https://atguru.github.io/omnigamer/data-deletion.html
