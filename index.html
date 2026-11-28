@@ -3,69 +3,190 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OmniGamer</title>
-  <meta name="description" content="OmniGamer is a desktop app for gamers and streamers. It clips key moments from your stream and helps you post them, only after you approve.">
+  <title>OmniGamer — Clip the moment. Post only when you say so.</title>
+  <meta name="description" content="OmniGamer is a desktop app for gamers and streamers. It runs on your computer, clips moments when you say a phrase, and helps you post them only after you approve.">
+  <meta name="theme-color" content="#07060d">
   <link rel="icon" type="image/png" href="favicon.png" sizes="64x64">
   <link rel="apple-touch-icon" href="logo.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="landing.css">
 </head>
-<body>
-  <div class="wrap">
-    <header class="site home">
-      <a class="brand" href="index.html">
-        <img class="logo" src="logo.png" width="512" height="512" alt="OmniGamer icon: a chrome game controller with a red record button, surrounded by purple and cyan light">
-        <span>
-          <span class="wordmark">OmniGamer</span>
-          <span class="tag">For gamers and streamers</span>
-        </span>
-      </a>
-    </header>
-    <main>
-      <h1>Clip the moment. Post only when you say so.</h1>
-      <p class="lede">OmniGamer is a desktop app for gamers and streamers. It runs on your computer, listens for key phrases you choose during a stream, clips those moments, and helps you draft a social post. A clip is uploaded only after you approve it.</p>
+<body class="landing">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="landing-header">
+    <a class="brand" href="index.html">
+      <img class="logo" src="logo.png" width="512" height="512" alt="OmniGamer icon: a chrome game controller with a red record button, surrounded by purple and cyan light">
+      <span>
+        <span class="wordmark">OmniGamer</span>
+        <span class="tag">For gamers and streamers</span>
+      </span>
+    </a>
+    <nav class="landing-nav" aria-label="Page">
+      <a class="extra" href="#features">Features</a>
+      <a class="extra" href="#how">How it works</a>
+      <a class="extra" href="#addons">Add-ons</a>
+      <a class="btn primary header-cta" href="#early-access">Get early access</a>
+    </nav>
+  </header>
 
+  <main id="main" class="landing-main">
+    <section class="hero">
+      <div class="hero-copy">
+        <ul class="pills" aria-label="Highlights">
+          <li>Runs on your computer</li>
+          <li>You approve every post</li>
+          <li>TikTok today</li>
+        </ul>
+        <h1>Clip the moment. Post only when you say so.</h1>
+        <p class="lede">OmniGamer is a desktop app for gamers and streamers. It runs on your computer, saves a clip when you say a phrase you choose, and helps you edit it. A clip is uploaded only after you approve it.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#early-access">Get early access</a>
+          <a class="btn ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source type="image/webp" srcset="images/shot-clips.webp">
+          <img src="images/shot-clips.png" width="1600" height="1000" alt="The OmniGamer Clips editor, with sample test-pattern clips on the left, a vertical preview in the center, a timeline with a Clutch text label, and Export and Send to approval queue buttons. A Drafts only badge is in the corner.">
+        </picture>
+        <figcaption>The built-in OmniClip editor, shown with small sample clips — not live gameplay. Nothing on this page posts until you approve it.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="features">
       <h2>What it does</h2>
-      <ul class="card-list">
+      <p class="intro">Here is what you can do in OmniGamer today. YouTube and Instagram publishing are still on the way, chat is a basic preview, and the add-ons further down are planned.</p>
+      <ul class="feature-grid">
         <li>
-          <strong>Phrase-based clipping</strong>
-          You pick the phrases. When you say them on stream, OmniGamer saves a short or long clip of that moment.
+          <h3>Say a phrase, save the clip</h3>
+          <p>You pick the phrases. One saves about the last 30 seconds, one saves about the last two minutes, and one only starts a post draft. The built-in phrases are “Vault it,” “Vault the whole thing,” and “Pop lock and drop it.” You can change them.</p>
         </li>
         <li>
-          <strong>Drafts, then you decide</strong>
-          OmniGamer can help write a caption and queue a post for TikTok, Instagram, YouTube, or Discord. Every post needs your approval before it is published.
+          <h3>Edit in OmniClip</h3>
+          <p>Trim a clip, change its speed, punch in, make a vertical video for phones, add text, and mix audio. Captions can be created with a free engine that runs on your computer. Then export, or send a draft to the approval queue.</p>
         </li>
         <li>
-          <strong>Platforms</strong>
-          Connect YouTube to upload approved clips (as Unlisted by default) and Instagram to publish approved clips as Reels. You can also connect TikTok or Discord. Nothing is published until you approve that clip.
+          <h3>You approve every post</h3>
+          <p>Finished clips wait in the approval queue. Approving a clip does not send it. You press Approve, then you press Post. OmniGamer never posts on its own.</p>
         </li>
         <li>
-          <strong>Local first</strong>
-          Clips, recordings, settings, and account tokens stay on your computer. OmniGamer does not show ads and does not sell your data.
+          <h3>TikTok today</h3>
+          <p>After you approve a clip, OmniGamer can send it to your TikTok inbox as a draft that you finish in TikTok. YouTube and Instagram publishing are on the way.</p>
+        </li>
+        <li>
+          <h3>Chat (preview)</h3>
+          <p>A built-in chat can answer basic questions about OmniGamer. It stays on your computer, cannot control clips or post, and spoken replies are not available yet.</p>
+        </li>
+        <li>
+          <h3>Check if you are ready</h3>
+          <p>The Status tab reads your streaming program, the clip recorder, whether OmniGamer is listening, and how busy this computer is. It does not start or stop your stream.</p>
         </li>
       </ul>
+    </section>
 
-      <div class="legal-links">
-        <p>Before you connect a platform account, please read:</p>
-        <ul>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="data-deletion.html">Data deletion</a></li>
-        </ul>
+    <section class="section" id="how">
+      <h2>How it works</h2>
+      <p class="intro">OmniGamer runs locally on your PC. In Settings you choose where the game picture comes from. The choice is used the next time you press Start listening.</p>
+      <ul class="how-grid">
+        <li>
+          <p class="kicker">Console players</p>
+          <h3>Console with a capture card</h3>
+          <p>A capture card brings the picture from your console into this computer. OmniGamer can then save clips from that picture when you say your phrase.</p>
+        </li>
+        <li>
+          <p class="kicker">PC streamers</p>
+          <h3>PC game on this computer</h3>
+          <p>The game runs on this computer. Your stream program, such as OBS, keeps the scene you already have open. OmniGamer does not start or stop that stream.</p>
+        </li>
+      </ul>
+      <p class="note">A third choice, PC without OBS, is marked “Coming later” and cannot be chosen yet.</p>
+      <figure class="shot" style="margin-top:1.15rem">
+        <picture>
+          <source type="image/webp" srcset="images/shot-settings.webp">
+          <img src="images/shot-settings.png" width="1600" height="1000" alt="OmniGamer Settings, with Console with a capture card selected, plus options for a PC game on this computer and PC without OBS marked Coming later. The demo name is Player One.">
+        </picture>
+        <figcaption>Settings is where you choose a console with a capture card or a PC game on this computer.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="addons">
+      <h2>Planned add-ons</h2>
+      <p class="intro">These add-on tiles are in the app, but this build does not do these things yet. They are not included with the base app today.</p>
+      <ul class="addon-grid">
+        <li>
+          <p class="kicker">Not in this build yet</p>
+          <h3>Tailnet</h3>
+          <p>Use OmniGamer from your other devices.</p>
+        </li>
+        <li>
+          <p class="kicker">Not in this build yet</p>
+          <h3>Phone</h3>
+          <p>Calls and texts.</p>
+        </li>
+        <li>
+          <p class="kicker">Not in this build yet</p>
+          <h3>Briefing</h3>
+          <p>A spoken daily recap.</p>
+        </li>
+        <li>
+          <p class="kicker">Not in this build yet</p>
+          <h3>Discord</h3>
+          <p>Send a clip to Discord.</p>
+        </li>
+        <li>
+          <p class="kicker">Not in this build yet</p>
+          <h3>OmniVideo</h3>
+          <p>A separate video tool.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="shots">
+      <h2>Inside the app</h2>
+      <p class="intro">These pictures were taken from the real OmniGamer app on a walkthrough install. The name “Player One” and the color-bar clips are sample data, not a live stream.</p>
+      <div class="gallery">
+        <figure class="shot wide">
+          <picture>
+            <source type="image/webp" srcset="images/shot-home.webp">
+            <img src="images/shot-home.png" width="1600" height="767" alt="OmniGamer Home for a demo user named Player One, with a setup checklist, Start listening and Stop listening buttons, a latest sample clip, and an empty approval queue. The corner badge says Drafts only.">
+          </picture>
+          <figcaption>Home shows what is left to set up, your latest clip, and anything waiting for your approval.</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source type="image/webp" srcset="images/shot-phrases.webp">
+            <img src="images/shot-phrases.png" width="1600" height="948" alt="The Phrases tab listing Vault it for 30 seconds, Vault the whole thing for two minutes, and Pop lock and drop it for a draft only, with a badge that says Nothing posts by itself.">
+          </picture>
+          <figcaption>Phrases are the words you say to save a short clip, a longer clip, or a post draft.</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source type="image/webp" srcset="images/shot-queue.webp">
+            <img src="images/shot-queue.png" width="1600" height="488" alt="The Approval queue tab, with a TikTok draft form, a Save draft button, and a message that nothing is waiting. A badge says Nothing posts itself.">
+          </picture>
+          <figcaption>The approval queue is where drafts wait. Nothing posts itself.</figcaption>
+        </figure>
       </div>
+    </section>
 
-      <h2>Contact</h2>
-      <p>Questions about OmniGamer, this site, or your data: <a href="mailto:atg.omnix@gmail.com">atg.omnix@gmail.com</a>.</p>
-    </main>
-  <footer class="site">
+    <section class="cta-band" id="early-access">
+      <h2>Coming soon</h2>
+      <p>OmniGamer is not available to download yet. If you want to be told when it is ready, send an email and we will get back to you. There is no signup form and no payment on this page.</p>
+      <a class="btn primary" href="mailto:guru_morgan@atguru.xyz?subject=OmniGamer%20early%20access">Email for early access</a>
+    </section>
+
+    <p class="note">Clips, recordings, settings, and account tokens stay on your computer. OmniGamer does not show ads and does not sell your data. Before you connect a platform account, please read the <a href="privacy.html">Privacy Policy</a>, <a href="terms.html">Terms of Service</a>, and <a href="data-deletion.html">data deletion</a> pages.</p>
+  </main>
+
+  <footer class="site landing-footer">
     <nav aria-label="Legal">
       <a href="index.html">Home</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
       <a href="data-deletion.html">Data deletion</a>
-      <a href="mailto:atg.omnix@gmail.com">Contact</a>
+      <a href="mailto:guru_morgan@atguru.xyz">Contact</a>
     </nav>
-    <p>© 2026 OmniGamer. Effective date: November 28, 2026.</p>
+    <p>© 2026 OmniGamer.</p>
   </footer>
-  </div>
 </body>
 </html>
