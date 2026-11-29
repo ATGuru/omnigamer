@@ -22,7 +22,7 @@
     </header>
     <main>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: November 28, 2026. Operator: OmniGamer. Contact: <a href="mailto:atg.omnix@gmail.com">atg.omnix@gmail.com</a>.</p>
+      <p class="updated">Effective date: November 28, 2026. Last updated: November 28, 2026. Operator: OmniGamer. Contact: <a href="mailto:atg.omnix@gmail.com">atg.omnix@gmail.com</a>.</p>
       <p>This Privacy Policy explains what information OmniGamer (“we,” “us,” or “our”) stores, uses, and shares when you use the OmniGamer desktop application and this website. It also describes how we handle data from TikTok, Instagram (through Meta), YouTube (through Google), and Discord.</p>
       <p>You can also read our <a href="terms.html">Terms of Service</a>, our <a href="data-deletion.html">data deletion instructions</a>, and return to the <a href="index.html">OmniGamer home page</a>.</p>
 
@@ -58,13 +58,15 @@
 
       <p><strong>Instagram and Meta.</strong> Instagram connections use Facebook Login. OmniGamer requests these permissions: <code>instagram_basic</code> (to identify the Instagram professional account you connect and show its username), <code>pages_show_list</code> and <code>pages_read_engagement</code> (to find the Facebook Page linked to that Instagram account and obtain the Page access token that Instagram’s publishing API requires), and <code>instagram_content_publish</code> (to publish a Reel to your Instagram account only after you approve that clip and press Post). OmniGamer does not read your followers, comments, messages, or insights. Account IDs, your username, the Page ID, and access tokens are stored only on your computer. <a href="https://www.facebook.com/privacy/policy/">Meta’s Privacy Policy</a> and the <a href="https://help.instagram.com/519522125107875">Instagram Privacy Policy</a> also apply, as do Meta’s and Instagram’s terms.</p>
 
+      <p><strong>Temporary copy for Instagram.</strong> When you approve a clip and then post it to Instagram, and Instagram needs a link instead of a direct upload, OmniGamer stores a temporary copy of that video in a private storage bucket so Instagram can fetch it. Instagram receives a short-lived link, not access to the bucket. The copy is deleted right after the Reel is posted, or within about 24 hours if posting does not finish. This copy is made only for a post you approved, and it is not used for anything else.</p>
+
       <p><strong>YouTube (Google).</strong> When you connect YouTube, OmniGamer requests permission to upload videos (<code>https://www.googleapis.com/auth/youtube.upload</code>) to the YouTube channel you authorize. We use that access only to upload videos you approve and to complete related upload tasks in the app. See section 6 for what Google data OmniGamer handles, our Google Limited Use disclosure, and the required Google and YouTube policy links.</p>
 
       <p><strong>Discord.</strong> Discord posting uses a webhook URL you provide. That URL is stored on your computer and is used only to send messages or clips you approve to the channel the webhook points to. Discord’s terms and privacy policy also apply.</p>
 
       <h2><span class="num">5.</span> Token-exchange service for TikTok, Meta, and Google</h2>
-      <p>Desktop apps cannot safely ship a TikTok, Meta, or Google client secret inside the install. To finish sign-in, OmniGamer operates a token-exchange service. When you connect TikTok, Instagram, or YouTube, the app sends the authorization code from that sign-in to this service. The service uses the client secret to exchange the code for access and refresh tokens, then returns those tokens to the app on your computer. For Google / YouTube, that is a one-time authorization code. The service does not store the code, the tokens, or your videos.</p>
-      <p>The token-exchange service exists only to complete that exchange. It does not receive or store your video files or clips, and it does not store tokens in its own database. Ordinary platform request logs may still be retained by the host. OAuth tokens are stored on your machine for ongoing use in the app. You can disconnect an account in OmniGamer at any time.</p>
+      <p>Desktop apps cannot safely ship a TikTok, Meta, or Google client secret inside the install. To finish sign-in, OmniGamer operates a token-exchange service. When you connect TikTok, Instagram, or YouTube, the app sends the authorization code from that sign-in to this service. The service uses the client secret to exchange the code for access and refresh tokens, then returns those tokens to the app on your computer. For Google / YouTube, that is a one-time authorization code. The service does not store the code or the tokens, and for YouTube and TikTok it does not receive your videos.</p>
+      <p>The token-exchange service exists mainly to complete that exchange. It does not store tokens in its own database. The one exception for video files is the temporary Instagram copy described in section 4: it is used only when you post to Instagram, and it is deleted right after posting or within about 24 hours. Ordinary platform request logs may still be retained by the host. OAuth tokens are stored on your machine for ongoing use in the app. You can disconnect an account in OmniGamer at any time.</p>
 
       <h2><span class="num">6.</span> Google API Services and YouTube data (Limited Use)</h2>
       <p>OmniGamer’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Limited Use</a> requirements.</p>
@@ -142,7 +144,7 @@
       <a href="data-deletion.html">Data deletion</a>
       <a href="mailto:atg.omnix@gmail.com">Contact</a>
     </nav>
-    <p>© 2026 OmniGamer. Effective date: November 28, 2026.</p>
+    <p>© 2026 OmniGamer. Effective date: November 28, 2026. Last updated: November 28, 2026.</p>
   </footer>
   </div>
 </body>
