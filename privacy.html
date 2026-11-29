@@ -62,13 +62,13 @@
 
       <p><strong>Discord.</strong> Discord posting uses a webhook URL you provide. That URL is stored on your computer and is used only to send messages or clips you approve to the channel the webhook points to. Discord’s terms and privacy policy also apply.</p>
 
-      <h2><span class="num">5.</span> Token-exchange service for TikTok and Meta</h2>
-      <p>Desktop apps cannot safely ship a TikTok or Meta client secret inside the install. To finish sign-in, OmniGamer operates a token-exchange service. When you connect TikTok or Instagram, the app sends the authorization code from that sign-in to this service. The service uses the client secret to exchange the code for access and refresh tokens, then returns those tokens to the app on your computer.</p>
+      <h2><span class="num">5.</span> Token-exchange service for TikTok, Meta, and Google</h2>
+      <p>Desktop apps cannot safely ship a TikTok, Meta, or Google client secret inside the install. To finish sign-in, OmniGamer operates a token-exchange service. When you connect TikTok, Instagram, or YouTube, the app sends the authorization code from that sign-in to this service. The service uses the client secret to exchange the code for access and refresh tokens, then returns those tokens to the app on your computer. For Google / YouTube, that is a one-time authorization code. The service does not store the code, the tokens, or your videos.</p>
       <p>The token-exchange service exists only to complete that exchange. It does not receive or store your video files or clips, and it does not store tokens in its own database. Ordinary platform request logs may still be retained by the host. OAuth tokens are stored on your machine for ongoing use in the app. You can disconnect an account in OmniGamer at any time.</p>
 
       <h2><span class="num">6.</span> Google API Services and YouTube data (Limited Use)</h2>
       <p>OmniGamer’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Limited Use</a> requirements.</p>
-      <p><strong>What Google data OmniGamer handles.</strong> When you connect YouTube, Google gives OmniGamer an access token and a refresh token that allow it to upload videos to the channel you chose (scope <code>https://www.googleapis.com/auth/youtube.upload</code>). OmniGamer does not read your channel, videos, playlists, comments, subscribers, or analytics, and it does not receive your name or email. The tokens are stored in a sealed local file on your computer. The video files you approve are sent directly from your computer to YouTube. Nothing is sent to us. We keep no copy of Google user data on any server.</p>
+      <p><strong>What Google data OmniGamer handles.</strong> When you connect YouTube, Google gives OmniGamer an access token and a refresh token that allow it to upload videos to the channel you chose (scope <code>https://www.googleapis.com/auth/youtube.upload</code>). OmniGamer does not read your channel, videos, playlists, comments, subscribers, or analytics, and it does not receive your name or email. To finish Google / YouTube sign-in, the app sends the one-time authorization code to OmniGamer’s token-exchange service, as described in section 5. That service returns the tokens to the app on your computer and does not store the tokens or your videos. The tokens are then stored in a sealed local file on your computer. The video files you approve are sent directly from your computer to YouTube. We keep no copy of Google user data on any server.</p>
       <p>In particular:</p>
       <ul>
         <li>We use YouTube / Google user data only to provide and improve the user-facing upload and account-connection features that are visible in OmniGamer.</li>
@@ -94,7 +94,7 @@
       <p>We share information only as described in this policy:</p>
       <ul>
         <li>With a platform you connected (TikTok, Meta/Instagram, YouTube/Google, or Discord), when you approve a post or otherwise use a feature that has to contact that platform.</li>
-        <li>With the OmniGamer token-exchange service, limited to completing TikTok and Meta sign-in as described in section 5.</li>
+        <li>With the OmniGamer token-exchange service, limited to completing TikTok, Meta, and Google / YouTube sign-in as described in section 5.</li>
         <li>With a third-party AI provider you have configured, limited to the text needed for that request.</li>
         <li>If required by law, or to protect the rights, safety, or security of OmniGamer or others.</li>
       </ul>
