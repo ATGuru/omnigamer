@@ -54,7 +54,7 @@ body.landing .skip:focus {
   height: 52px;
   border-radius: 12px;
   display: block;
-  background: #05040a;
+  background: transparent;
 }
 
 .landing-header .wordmark {

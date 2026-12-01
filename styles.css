@@ -58,7 +58,7 @@ header.site img.logo {
   height: 56px;
   border-radius: 13px;
   display: block;
-  background: #05040a;
+  background: transparent;
 }
 
 header.site .wordmark {
